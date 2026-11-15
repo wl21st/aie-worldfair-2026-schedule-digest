@@ -22,7 +22,7 @@ Complete table of all 561 schedule records from the [official sessions.json sour
 
 ### ▶️ [YouTube Channel Catalog](./ai-engineer-youtube-channel-videos.html)
 
-Newest-first catalog of 1,398 videos from the official AI Engineer YouTube channel, with thumbnails, duration, and deterministic topic tags for spotting new uploads.
+Newest-first catalog of 1,512 videos from the official AI Engineer YouTube channel, with thumbnails, duration, and deterministic topic tags for spotting new uploads.
 
 See the [World's Fair 2026 latest-upload view](./ai-engineer-youtube-new-uploads.html) for the focused playlist-only catalog, sorted newest first.
 
@@ -30,7 +30,7 @@ Use the [watermarked refresh workflow](./YOUTUBE_REFRESH.html) to detect the exa
 
 ### 🎬 [World's Fair 2026 YouTube Videos](./ai-engineer-worlds-fair-2026-youtube-videos.html)
 
-Newest-first list of the 387 currently identified videos in the official World's Fair 2026 playlist, with thumbnails, duration, and topic tags.
+Newest-first list of the 530 playlist videos matched to the current channel feed, with thumbnails, duration, and topic tags. The playlist snapshot contains 535 unique IDs; five are not present in the channel feed snapshot.
 
 ### 🎤 [Keynotes](./keynotes.html)
 

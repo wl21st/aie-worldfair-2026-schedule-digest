@@ -2,6 +2,13 @@
 
 This file records refreshes and content changes to the AI Engineer World's Fair 2026 schedule digest repository.
 
+## 2026-11-15
+
+- Refreshed the official AI Engineer channel feed from 1,398 to 1,512 entries. The watermark comparison found 114 unseen videos in a complete newest-first prefix before `4UtrRVtUN_g`; all 1,398 prior IDs were present and none were missing.
+- Refreshed the World's Fair 2026 playlist snapshot from 392 to 535 unique video IDs (143 added, none removed). Regenerated the playlist catalog with 530 videos matched to the channel feed; five playlist IDs are not present in the current channel snapshot.
+- Regenerated the full channel catalog and categorized summary, the playlist-only latest-upload page, and the 561-session catalog. The session catalog now has 342 confident YouTube links (189 playlist, 8 channel-feed, 145 previously verified).
+- Captured the refreshed channel metadata at `2026-11-15T23:03:30Z`; title-derived categories and tags remain deterministic. The schedule and speaker source snapshots were not changed.
+
 ## 2026-10-26
 
 - Used OpenCLI's official AI Engineer uploads adapter and per-video metadata to refresh the current feed. The candidate contained all 1,361 prior IDs and 1,398 total entries; all 37 new uploads formed a complete newest-first prefix before the existing boundary `_4Ph2dhmUFI`.
