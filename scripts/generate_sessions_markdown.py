@@ -271,6 +271,12 @@ def choose_youtube_link(
     if not candidates:
         return None, "none"
     candidates.sort(key=lambda item: item[:5], reverse=True)
+    # Repeated playlist entries are one recording, not competing matches.
+    # Keep the highest-scoring metadata when a video ID appears more than once.
+    unique_candidates = {}
+    for candidate in candidates:
+        unique_candidates.setdefault(candidate[5]["id"], candidate)
+    candidates = list(unique_candidates.values())
     best = candidates[0]
     second_score = candidates[1][0] if len(candidates) > 1 else 0.0
     # A small margin is acceptable for exact containment; fuzzy guesses need
