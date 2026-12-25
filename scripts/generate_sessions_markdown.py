@@ -30,6 +30,17 @@ YOUTUBE_PLAYLIST_URL = "https://www.youtube.com/playlist?list=PLDyBmFH9HlVc"
 YOUTUBE_CHANNEL_URL = "https://www.youtube.com/@aiDotEngineer"
 SESSIONS_SOURCE_URL = "https://www.ai.engineer/worldsfair/2026/sessions.json"
 
+# Recordings retitled too heavily for fuzzy matching. Each was checked against
+# the official schedule's title and speakers.
+CURATED_LINKS = {
+    "The best SDLC is the one you build yourself: Why orchestration changes everything": "ojJXgXLUQFc",
+    "Teaching Agents to Search: Building Synthetic Training Pipelines with NVIDIA Data Designer": "qFaKvbVc5cE",
+    "Agent Speedrun: Idea → Code → Deploy → Observe, Fix → Ship": "YXiLj4tJt5A",
+    "From Zero to Leaderboard: Building an End-to-End AI Agent Evaluation Pipeline": "YIxzNZDDy1A",
+    "Build a Platform, Unleash an Agent on it.... and Watch it Burn!": "1tpqdglI3T0",
+    "SonarQube + OpenAI: Wiring Your Team for Agentic Development": "bI8WyG9YB0I",
+}
+
 TOKEN_RE = re.compile(r"[A-Za-z][A-Za-z0-9+#./-]*")
 VIDEO_SUFFIX_RE = re.compile(r"\s+(?:[—–|-])\s+.*$")
 PART_RE = re.compile(r"\bpart\s+\d+(?:\s+of\s+\d+)?\b", re.IGNORECASE)
@@ -229,7 +240,11 @@ def choose_youtube_link(
     videos: list[dict[str, str]],
     existing_links: dict[str, str],
 ) -> tuple[str | None, str]:
-    session_key = title_key(str(session.get("title", "")))
+    title = str(session.get("title", ""))
+    if title in CURATED_LINKS:
+        return f"https://www.youtube.com/watch?v={CURATED_LINKS[title]}", "curated"
+
+    session_key = title_key(title)
     if session_key in existing_links:
         return existing_links[session_key], "existing-master"
 
@@ -463,6 +478,7 @@ def generate_markdown(
         "playlist_links": source_counts["playlist"],
         "channel_links": source_counts["channel"],
         "existing_master_links": source_counts["existing-master"],
+        "curated_links": source_counts["curated"],
         "ambiguous_or_unmatched": source_counts["ambiguous"] + source_counts["none"],
         "playlist_entries": len(videos),
     }

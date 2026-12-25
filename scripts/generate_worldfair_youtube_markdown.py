@@ -15,6 +15,13 @@ DEFAULT_PLAYLIST = ROOT / "raw" / "youtube-aiewf-2026-playlist.json"
 DEFAULT_OUTPUT = ROOT / "ai-engineer-worlds-fair-2026-youtube-videos.md"
 PLAYLIST_URL = "https://www.youtube.com/playlist?list=PLDyBmFH9HlVc"
 CHANNEL_URL = "https://www.youtube.com/@aiDotEngineer/videos"
+ONLINE_TRACK_URL = "https://www.youtube.com/playlist?list=PLcfpQ4tk2k0V1LNigteMgExP1rb4Hy8wn"
+# Public full-day streams listed in the Online Track playlist but not the
+# complete playlist: (video ID, duration, title).
+KEYNOTE_LIVESTREAMS = [
+    ("4sX_He5c4sI", "8h 51m 55s", "WF2026: Autoresearch & Keynotes ft. Anthropic, Google DeepMind, Amazon AGI, Sonar, Arena, Recursive"),
+    ("htM02KMNZnk", "8h 36m 51s", "WF2026: Software Factories & Keynotes ft. Microsoft, OpenAI, OpenClaw, Z.ai (GLM), MiniMax, HF"),
+]
 
 
 def playlist_ids(path: Path) -> set[str]:
@@ -49,6 +56,15 @@ def generate(entries: list[dict], playlist_id_set: set[str]) -> str:
         url = f"https://www.youtube.com/watch?v={video_id}"
         tags = "; ".join(tags_for(title)).replace("|", "\\|")
         lines.append(f"| {index} | [{title}]({url}) | {thumbnail(video_id)} | {duration_text(entry.get('duration'))} | {tags} |")
+    lines.extend([
+        "",
+        "## Keynote livestreams",
+        "",
+        f"Full-day recordings from the official [Online Track playlist]({ONLINE_TRACK_URL}). They are not in the complete playlist, so the counts and table above exclude them.[3]",
+        "",
+    ])
+    for video_id, duration, title in KEYNOTE_LIVESTREAMS:
+        lines.append(f"- [{title}](https://www.youtube.com/watch?v={video_id}) — {duration}[3]")
     missing = sorted(playlist_id_set - {str(entry["id"]) for entry in selected})
     lines.extend(["", "## Verification", ""])
     if missing:
@@ -61,6 +77,7 @@ def generate(entries: list[dict], playlist_id_set: set[str]) -> str:
         "",
         f"[1] {PLAYLIST_URL} — official AI Engineer World's Fair 2026 playlist.",
         f"[2] {CHANNEL_URL} — official AI Engineer channel video feed used for newest-first ordering.",
+        f"[3] {ONLINE_TRACK_URL} — official AI Engineer World's Fair Online Track 2026 playlist.",
         "",
     ])
     return "\n".join(lines)

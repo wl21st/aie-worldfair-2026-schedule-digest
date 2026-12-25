@@ -552,6 +552,13 @@ Playlist snapshot entries: **544**. Matched channel-feed entries: **539**. Tags 
 | 538 | [The Miranda Hypothesis: How Hamilton Poisoned Persona Evals - Jacob E. Thomas, Results Gen](https://www.youtube.com/watch?v=IJXjTLPzvAU) | <a href="https://www.youtube.com/watch?v=IJXjTLPzvAU" target="_blank" rel="noopener" aria-label="Watch on YouTube"><img class="youtube-thumbnail" src="https://i.ytimg.com/vi/IJXjTLPzvAU/hqdefault.jpg" alt="YouTube thumbnail" loading="lazy"></a> | 58m 17s | evals; Miranda; Hypothesis; Hamilton; Poisoned |
 | 539 | [6 Things to Know about AIE World's Fair 2026](https://www.youtube.com/watch?v=0S8xe9ftGTM) | <a href="https://www.youtube.com/watch?v=0S8xe9ftGTM" target="_blank" rel="noopener" aria-label="Watch on YouTube"><img class="youtube-thumbnail" src="https://i.ytimg.com/vi/0S8xe9ftGTM/hqdefault.jpg" alt="YouTube thumbnail" loading="lazy"></a> | 17m 50s | Things; Know; AIE; Fair |
 
+## Keynote livestreams
+
+Full-day recordings from the official [Online Track playlist](https://www.youtube.com/playlist?list=PLcfpQ4tk2k0V1LNigteMgExP1rb4Hy8wn). They are not in the complete playlist, so the counts and table above exclude them.[3]
+
+- [WF2026: Autoresearch & Keynotes ft. Anthropic, Google DeepMind, Amazon AGI, Sonar, Arena, Recursive](https://www.youtube.com/watch?v=4sX_He5c4sI) — 8h 51m 55s[3]
+- [WF2026: Software Factories & Keynotes ft. Microsoft, OpenAI, OpenClaw, Z.ai (GLM), MiniMax, HF](https://www.youtube.com/watch?v=htM02KMNZnk) — 8h 36m 51s[3]
+
 ## Verification
 
 The following playlist IDs were not present in the current channel feed snapshot: 2WZsT-znFTQ, PXXNCtfKZs0, Q9ycQHbDdJs, Z3fP-eMEx-8, sJHg0mC5Png.
@@ -560,3 +567,4 @@ The following playlist IDs were not present in the current channel feed snapshot
 
 [1] https://www.youtube.com/playlist?list=PLDyBmFH9HlVc — official AI Engineer World's Fair 2026 playlist.
 [2] https://www.youtube.com/@aiDotEngineer/videos — official AI Engineer channel video feed used for newest-first ordering.
+[3] https://www.youtube.com/playlist?list=PLcfpQ4tk2k0V1LNigteMgExP1rb4Hy8wn — official AI Engineer World's Fair Online Track 2026 playlist.
