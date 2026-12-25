@@ -52,9 +52,35 @@ Operational documentation, repository scope, and context guidelines for AI codin
 
 ## 🧩 Special Topics
 
+Browse the full [Special Topics Hub](./digest/special-topics.html) for a side-by-side overview of all seven curated sub-topics.
+
 ### 🏭 [Software Factory & Dark Factory](./digest/software-factory.html)
 
 Curated index of Dark Factory and Software Factory talks, YouTube channel recordings, and main-stage keynote takeaways (definitions, validation loops, counter-views, and hype vs. reality).
+
+### 🔁 [Harness & Loop Engineering](./digest/harness-loop-engineering.html)
+
+Talks and keynote excerpts on agent harness design, Ralph loops, feedback loops, and long-running iterative execution.
+
+### ✅ [Eval (Evaluation & Benchmarking)](./digest/eval.html)
+
+Curated high-signal talks on AI evals, closed-loop evaluation, agentic benchmarking, eval platforms, and production failure analysis.
+
+### ♻️ [RSI (Recursive Self-Improvement)](./digest/rsi.html)
+
+Self-improving agents and software factories, recursive model/code improvement, recursive language models (RLM), and automated AI research.
+
+### ⚡ [KV Cache & Prompt Caching](./digest/kv-cache.html)
+
+KV cache-aware routing, prefill/decode disaggregation, prompt caching economics, on-device memory limits, and cache-based security signals.
+
+### 🧱 [Agent Platform & Infrastructure](./digest/agent-platform.html)
+
+Control planes, durable agent execution (replay vs. snapshot), workflow engines, and enterprise agent platforms.
+
+### 📦 [Sandbox & Agent Isolation](./digest/sandbox.html)
+
+MicroVM isolation, network-as-sandbox, cloud sandbox fleets, GPU/mobile sandboxes, and running LLM-generated code safely.
 
 ---
 
