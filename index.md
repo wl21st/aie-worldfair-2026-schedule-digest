@@ -52,7 +52,7 @@ Operational documentation, repository scope, and context guidelines for AI codin
 
 ## 🧩 Special Topics
 
-Browse the full [Special Topics Hub](./digest/special-topics.html) for a side-by-side overview of all seven curated sub-topics.
+Browse the full [Special Topics Hub](./digest/special-topics.html) for a side-by-side overview of all nine curated sub-topics (each ranked by combined entropy, length, likes, and comments).
 
 ### 🏭 [Software Factory & Dark Factory](./digest/software-factory.html)
 
@@ -81,6 +81,14 @@ Control planes, durable agent execution (replay vs. snapshot), workflow engines,
 ### 📦 [Sandbox & Agent Isolation](./digest/sandbox.html)
 
 MicroVM isolation, network-as-sandbox, cloud sandbox fleets, GPU/mobile sandboxes, and running LLM-generated code safely.
+
+### 🌐 [Open Models & Open Weights](./digest/open-models.html)
+
+Open-weight frontier models (DeepSeek, Gemma, GLM, Kimi, Llama, MiniMax, Mistral, Qwen, Command R), enterprise adoption, and edge/CPU inference.
+
+### 🎯 [Post-Training & RL](./digest/post-training.html)
+
+Reinforcement learning for agents, RFT/DPO/SFT, fine-tuning, distillation, data curation, and when not to fine-tune.
 
 ---
 

@@ -1,0 +1,1199 @@
+{
+  "-NFMsM2y0Vk": {
+    "comment_count": 173,
+    "duration": 1224,
+    "like_count": 4736,
+    "title": "12 Rules for a Software Factory That Doesn't Ship Slop \u2014 Dex Horthy, Factory",
+    "view_count": 452396
+  },
+  "-TiET_K-E_g": {
+    "comment_count": 26,
+    "duration": 1260,
+    "like_count": 1810,
+    "title": "From 46% to 90%: Fine-Tuning Tiny LLMs for On-Device Agents \u2014 Cormac Brick, Google",
+    "view_count": 90047
+  },
+  "-hYqt8M9u_M": {
+    "comment_count": 1,
+    "duration": 1083,
+    "like_count": 37,
+    "title": "The GenAI Maturity Curve or  You Probably Don't Need Fine Tuning: Kyle Corbitt",
+    "view_count": 1707
+  },
+  "-mRi-B3t6fA": {
+    "comment_count": 83,
+    "duration": 1044,
+    "like_count": 1681,
+    "title": "Llamafile: bringing AI to the masses with fast CPU inference: Stephen Hood and Justine Tunney",
+    "view_count": 49980
+  },
+  "0vphxNt4wyk": {
+    "comment_count": 45,
+    "duration": 1305,
+    "like_count": 1879,
+    "title": "Don't Ship Skills Without Evals \u2014 Philipp Schmid, Google DeepMind",
+    "view_count": 106010
+  },
+  "12v5S1n1eOY": {
+    "comment_count": 9,
+    "duration": 1145,
+    "like_count": 449,
+    "title": "Building an Agentic Platform \u2014 Ben Kus, CTO Box",
+    "view_count": 28207
+  },
+  "17-YSUHo6Lk": {
+    "comment_count": 12,
+    "duration": 1105,
+    "like_count": 524,
+    "title": "Building Blocks for Uber\u2019s Software Factory\u2014 Uday Kiran Medisetty & Adam Huda, Uber",
+    "view_count": 38098
+  },
+  "1KedACPCONk": {
+    "comment_count": 6,
+    "duration": 1024,
+    "like_count": 132,
+    "title": "The Rise of the Agent Workforce: Rethinking Agent Infrastructure \u2014 Ankit Mathur, Databricks",
+    "view_count": 24872
+  },
+  "1NWnSwCB4NM": {
+    "comment_count": 2,
+    "duration": 431,
+    "like_count": 26,
+    "title": "Your KV Cache Can Spot Attacks on Your AI Agents - Ari Azarafrooz, Intrinsec AI",
+    "view_count": 5273
+  },
+  "1tpqdglI3T0": {
+    "comment_count": 1,
+    "duration": 3155,
+    "like_count": 12,
+    "title": "Build a Platform and Watch It Burn \u2014 Michael Forrester, Accenture & Whitney Lee, Datadog",
+    "view_count": 3816
+  },
+  "2TLXsxkz0zI": {
+    "comment_count": 50,
+    "duration": 6505,
+    "like_count": 704,
+    "title": "Ralph Loops: Build Dumb AI Loops That Ship \u2014 Chris Parsons, Cherrypick",
+    "view_count": 43426
+  },
+  "2e9ANoOEn28": {
+    "comment_count": 23,
+    "duration": 1923,
+    "like_count": 272,
+    "title": "What if the harness mattered more than the model? - Aditya Bhargava, Etsy",
+    "view_count": 11094
+  },
+  "31GUkCBD-Uc": {
+    "comment_count": 40,
+    "duration": 1298,
+    "like_count": 1622,
+    "title": "Building Closed-Loop Evals for a Multimodal Agent at Scale \u2014 Soumya Gupta & Jai Chopra, Uber",
+    "view_count": 154361
+  },
+  "3WV1vT0B0cg": {
+    "comment_count": 3,
+    "duration": 1009,
+    "like_count": 82,
+    "title": "The Rise of Open Models in the Enterprise \u2014 Amir Haghighat, Baseten",
+    "view_count": 3618
+  },
+  "3hXJI2q0Jz8": {
+    "comment_count": 7,
+    "duration": 1428,
+    "like_count": 309,
+    "title": "Recursive Coding Agents - Raymond Weitekamp, OpenProse",
+    "view_count": 14494
+  },
+  "48YUYDjwfYY": {
+    "comment_count": 5,
+    "duration": 1088,
+    "like_count": 31,
+    "title": "Stop Rationing Tokens: Let the Harness Pick the Model \u2014 Kimchi by Cast AI",
+    "view_count": 7780
+  },
+  "4VhbYlfC7Gs": {
+    "comment_count": 20,
+    "duration": 905,
+    "like_count": 162,
+    "title": "Malleable Evals: Why Are We Evaluating Adaptive Systems with Static Tests? \u2014 Vincent Koc, OpenClaw",
+    "view_count": 11361
+  },
+  "4loPnxvWWhg": {
+    "comment_count": 2,
+    "duration": 999,
+    "like_count": 29,
+    "title": "Your Fine-Tuned Model Is Tech Debt: A 50x ROI House of Cards \u2014 Dan Bjornn, Lease End",
+    "view_count": 1756
+  },
+  "5Cxe5dv2Xlw": {
+    "comment_count": 6,
+    "duration": 1248,
+    "like_count": 65,
+    "title": "Why AI Agents Need Million-Token Context \u2014 Thomas Wolf & Olive Song, MiniMax",
+    "view_count": 17574
+  },
+  "5qNXdLbEdew": {
+    "comment_count": 2,
+    "duration": 1698,
+    "like_count": 277,
+    "title": "AI Platform Engineering: Patrick Debois",
+    "view_count": 16442
+  },
+  "7WUzHIF32vA": {
+    "comment_count": 3,
+    "duration": 1125,
+    "like_count": 22,
+    "title": "If Your AI Scores 100%, Your Eval Is Wrong - Ramakrishnan Lokanathan, eslams.com",
+    "view_count": 7251
+  },
+  "7Y4sbZgBdnc": {
+    "comment_count": 183,
+    "duration": 1094,
+    "like_count": 3362,
+    "title": "Is the Agent Harness Dead? \u2014 Jediah Katz, SpaceXAI",
+    "view_count": 457187
+  },
+  "7jjudsEhBtM": {
+    "comment_count": 8,
+    "duration": 1043,
+    "like_count": 143,
+    "title": "Skills are new features: Building Skill-Centric Harness \u2014 Yogendra Miraje, FactSet",
+    "view_count": 5482
+  },
+  "89NuzmKokIk": {
+    "comment_count": 12,
+    "duration": 1948,
+    "like_count": 354,
+    "title": "Strategies for LLM Evals (GuideLLM, lm-eval-harness, OpenAI Evals Workshop) \u2014\u00a0Taylor Jordan Smith",
+    "view_count": 19813
+  },
+  "8oyalrfwgjw": {
+    "comment_count": 2,
+    "duration": 1047,
+    "like_count": 75,
+    "title": "RLM: Recursive Language Models for Large Codebases - Shashi, Superagentic AI",
+    "view_count": 4150
+  },
+  "8qWIPUia2O8": {
+    "comment_count": 20,
+    "duration": 935,
+    "like_count": 116,
+    "title": "Every Harness Will Become A Claw \u2014 Sam Bhagwat, Mastra",
+    "view_count": 6810
+  },
+  "8qaJcrhTraA": {
+    "comment_count": 9,
+    "duration": 2383,
+    "like_count": 102,
+    "title": "Keep the Harness, Own Your Inference \u2014 Francisco Javier Arceo, Baseten",
+    "view_count": 14986
+  },
+  "8ySD9XA19_Y": {
+    "comment_count": 8,
+    "duration": 3614,
+    "like_count": 136,
+    "title": "Build Your Own Agent Harness with eve and Vercel \u2014 Owen Kephart, Vercel",
+    "view_count": 24557
+  },
+  "9HbzAWnKbo4": {
+    "comment_count": 5,
+    "duration": 1235,
+    "like_count": 60,
+    "title": "From Signal to PR: Anatomy of a Self-Improving Agent \u2014 Jason Lopatecki, Arize",
+    "view_count": 3980
+  },
+  "9JFGohx4E7U": {
+    "comment_count": 6,
+    "duration": 826,
+    "like_count": 47,
+    "title": "GLM-5.2: Open Weights, Near-Frontier Intelligence \u2014 Zixuan Li, Z.ai",
+    "view_count": 9746
+  },
+  "9WiBJRO84yY": {
+    "comment_count": 1,
+    "duration": 1087,
+    "like_count": 147,
+    "title": "Building on the Codex Harness \u2014 Dominik Kundel, OpenAI",
+    "view_count": 55667
+  },
+  "9iN-cPnp7xg": {
+    "comment_count": 9,
+    "duration": 5108,
+    "like_count": 456,
+    "title": "[Evals Workshop] Mastering AI Evaluation: From Playground to Production",
+    "view_count": 31574
+  },
+  "9wZpvF3QleU": {
+    "comment_count": 11,
+    "duration": 1224,
+    "like_count": 101,
+    "title": "500 Skills, Zero Fine-Tuning: LinkedIn's Playbook for AI Agents \u2014 Ajay Prakash, LinkedIn",
+    "view_count": 16483
+  },
+  "A48uhxfxbsM": {
+    "comment_count": 4,
+    "duration": 4840,
+    "like_count": 170,
+    "title": "Agent Optimization with Pydantic AI: GEPA, Evals, Feedback Loops \u2014 Samuel Colvin, Pydantic",
+    "view_count": 12029
+  },
+  "ACPEpji5NV4": {
+    "comment_count": 1,
+    "duration": 1330,
+    "like_count": 61,
+    "title": "Distill the LLM, Don't Serve It: Search & Personalization at DoorDash \u2014 Raghav Saboo, DoorDash",
+    "view_count": 10138
+  },
+  "AHtGAgQ0Q_Q": {
+    "comment_count": 6,
+    "duration": 2306,
+    "like_count": 139,
+    "title": "Why, and how you need to sandbox AI-Generated Code? \u2014 Harshil Agrawal, Cloudflare",
+    "view_count": 7211
+  },
+  "AQv3qRCG6Gw": {
+    "comment_count": 7,
+    "duration": 1166,
+    "like_count": 173,
+    "title": "Reinforcement Learning without Verifiable Rewards \u2014 Will Brown, Prime Intellect",
+    "view_count": 7572
+  },
+  "AUuktOQPWYg": {
+    "comment_count": 3,
+    "duration": 1096,
+    "like_count": 90,
+    "title": "Decoding Mistral AI's Large Language Models: Devendra Chaplot",
+    "view_count": 4551
+  },
+  "AVMr9PMINyo": {
+    "comment_count": 2,
+    "duration": 1214,
+    "like_count": 23,
+    "title": "Agents at Scale: Inside MiniMax's Model and the Infrastructure Behind It \u2014 Dan Fu and Olive Song",
+    "view_count": 1511
+  },
+  "AnUH-wLTizU": {
+    "comment_count": 131,
+    "duration": 959,
+    "like_count": 1843,
+    "title": "I deleted 90% of my harness (And It Got Better) \u2014 Philipp Schmid, Google DeepMind",
+    "view_count": 219330
+  },
+  "BInpv7lGp1o": {
+    "comment_count": 3,
+    "duration": 1105,
+    "like_count": 45,
+    "title": "The Model Was Right. The Harness Failed. \u2014 Vinoth Govindarajan, OpenAI",
+    "view_count": 2132
+  },
+  "BM2JX9hqsVQ": {
+    "comment_count": 10,
+    "duration": 1469,
+    "like_count": 141,
+    "title": "What if the network was the sandbox? \u2014 Remy Guercio, Tailscale",
+    "view_count": 7773
+  },
+  "C1CXwRYbwuQ": {
+    "comment_count": 2,
+    "duration": 1134,
+    "like_count": 34,
+    "title": "Making Open Models 10x faster and better for Modern Application Innovation: Dmytro (Dima) Dzhulgakov",
+    "view_count": 1889
+  },
+  "CPFzXqnxIfk": {
+    "comment_count": 5,
+    "duration": 1650,
+    "like_count": 115,
+    "title": "Scaling Enterprise AI: Platform Challenges Beyond MCP \u2014 Utkarsh Shrivastava, Netflix",
+    "view_count": 17970
+  },
+  "C_GG5g38vLU": {
+    "comment_count": 381,
+    "duration": 1226,
+    "like_count": 8187,
+    "title": "Harnesses in AI: A Deep Dive \u2014 Tejas Kumar, IBM",
+    "view_count": 365441
+  },
+  "DqtmZE6Hl0g": {
+    "comment_count": 1,
+    "duration": 1053,
+    "like_count": 51,
+    "title": "The Prompt is the Platform - Dominik Tornow, Resonate HQ",
+    "view_count": 1884
+  },
+  "FB-MLPhL9Ms": {
+    "comment_count": 5,
+    "duration": 1113,
+    "like_count": 389,
+    "title": "The maturity phases of running evals \u2014 Phil Hetzel, Braintrust",
+    "view_count": 26832
+  },
+  "HvboD89DyQ8": {
+    "comment_count": 11,
+    "duration": 1139,
+    "like_count": 180,
+    "title": "No, That's Not a Software Factory \u2014 Ryan Cooke, WorkOS",
+    "view_count": 42213
+  },
+  "Ib5GBkD555M": {
+    "comment_count": 374,
+    "duration": 1157,
+    "like_count": 7944,
+    "title": "Harness Engineering is not Enough: Why Software Factories Fail \u2014 Dex Horthy, HumanLayer",
+    "view_count": 706899
+  },
+  "J4_jCrTxMkk": {
+    "comment_count": 7,
+    "duration": 2760,
+    "like_count": 67,
+    "title": "Compression at the Edge \u2014 NVIDIA, Unsloth, HuggingFace, Ollama",
+    "view_count": 2782
+  },
+  "JIsgyk0Paic": {
+    "comment_count": 46,
+    "duration": 1097,
+    "like_count": 2690,
+    "title": "Reinforcement Learning for Agents - Will Brown, ML Researcher at Morgan Stanley",
+    "view_count": 123001
+  },
+  "JNexz3Tbiu8": {
+    "comment_count": 112,
+    "duration": 1196,
+    "like_count": 3626,
+    "title": "Build the Workshop Before the Software Factory \u2014 Armin Ronacher, Earendil",
+    "view_count": 460908
+  },
+  "JfaLQqfXqPA": {
+    "comment_count": 10,
+    "duration": 6375,
+    "like_count": 492,
+    "title": "RFT, DPO, SFT: Fine-tuning with OpenAI \u2014 Ilan Bigio, OpenAI",
+    "view_count": 22708
+  },
+  "KA5kPbdkK2E": {
+    "comment_count": 14,
+    "duration": 1144,
+    "like_count": 148,
+    "title": "How Lovable self-improves every hour \u2014 Benjamin Verbeek, Lovable",
+    "view_count": 6573
+  },
+  "L173Z8DpaJg": {
+    "comment_count": 3,
+    "duration": 1251,
+    "like_count": 61,
+    "title": "The Agent Behind the Curtain: Building the Oz Cloud Agent Platform \u2014 Safia Abdalla, Warp",
+    "view_count": 6893
+  },
+  "L8OoYeDI_ls": {
+    "comment_count": 22,
+    "duration": 921,
+    "like_count": 306,
+    "title": "Evals Are Not Unit Tests \u2014 Ido Pesok, Vercel v0",
+    "view_count": 15030
+  },
+  "NTBX-wxUhHs": {
+    "comment_count": 4,
+    "duration": 1431,
+    "like_count": 30,
+    "title": "Context Platform Engineering to Reduce Token Anxiety \u2014 Val Bercovici, WEKA",
+    "view_count": 1767
+  },
+  "NdrSPm6NCdk": {
+    "comment_count": 20,
+    "duration": 3589,
+    "like_count": 269,
+    "title": "Evals in AI: A Deep Dive \u2014 Tejas Kumar, IBM",
+    "view_count": 18295
+  },
+  "Nqb7JTx0Pqo": {
+    "comment_count": 5,
+    "duration": 2129,
+    "like_count": 92,
+    "title": "MCP Agent Fine tuning Workshop - Ronan McGovern",
+    "view_count": 2907
+  },
+  "OC04sP_QgTI": {
+    "comment_count": 24,
+    "duration": 927,
+    "like_count": 735,
+    "title": "Ensure AI Agents Work: Evaluation Frameworks for Scaling Success \u2014\u00a0Aparna Dhinkaran, CEO Arize",
+    "view_count": 35256
+  },
+  "OE_lLNCNfQo": {
+    "comment_count": 1,
+    "duration": 695,
+    "like_count": 69,
+    "title": "YOLO Mode, Safely: MicroVM Sandboxes for Any Agent \u2014 Rowan Christmas, Docker",
+    "view_count": 8870
+  },
+  "ON5LIT0M4do": {
+    "comment_count": 4,
+    "duration": 611,
+    "like_count": 82,
+    "title": "Feedback Loops are All You Need \u2014 Mehedi Hassan, Granola",
+    "view_count": 5656
+  },
+  "OU0iA4Xo3Xw": {
+    "comment_count": 13,
+    "duration": 3685,
+    "like_count": 393,
+    "title": "Stop Prompting, Start Delegating \u2014 Ross Cefalu & Dex Horthy, Factory",
+    "view_count": 67184
+  },
+  "OV56RddyFuU": {
+    "comment_count": 31,
+    "duration": 1150,
+    "like_count": 744,
+    "title": "Self-Training Agents: Hermes Agent, HF Traces, Skills, MCP & Finetuning  \u2014 Merve Noyan, Hugging Face",
+    "view_count": 28766
+  },
+  "Ok6QdZHCcI8": {
+    "comment_count": 78,
+    "duration": 707,
+    "like_count": 1246,
+    "title": "How Revolut Cut AI Coding Costs 90% With Self-Hosted Open Models - David Abitbol, Revolut",
+    "view_count": 149508
+  },
+  "OkEGJ5G3foU": {
+    "comment_count": 143,
+    "duration": 9747,
+    "like_count": 4590,
+    "title": "[Full Workshop] Reinforcement Learning, Kernels, Reasoning, Quantization & Agents \u2014 Daniel Han",
+    "view_count": 182062
+  },
+  "OqM67QG_Ikk": {
+    "comment_count": 15,
+    "duration": 2673,
+    "like_count": 493,
+    "title": "From fork() to Fleet: Designing an Agent Sandbox Cloud \u2014 Abhishek Bhardwaj, OpenAI",
+    "view_count": 91107
+  },
+  "PEkRWqhBbl4": {
+    "comment_count": 6,
+    "duration": 947,
+    "like_count": 96,
+    "title": "Earning Autonomy: From Missions to Workstreams \u2014 Luke Alvoeiro, Factory",
+    "view_count": 17429
+  },
+  "QuuIywMG4s8": {
+    "comment_count": 3,
+    "duration": 1144,
+    "like_count": 102,
+    "title": "Evals Are Broken, Use Them Anyway \u2014 Ara Khan, Cline",
+    "view_count": 6323
+  },
+  "Qvp9vw4jJQ8": {
+    "comment_count": 1,
+    "duration": 865,
+    "like_count": 53,
+    "title": "Break It 'Til You Make It: Building the Self-Improving Stack for AI Agents - Aparna Dhinakaran",
+    "view_count": 2543
+  },
+  "R3-anFK1YM8": {
+    "comment_count": 29,
+    "duration": 784,
+    "like_count": 649,
+    "title": "Memory Harnesses for Long-Running Research Agents \u2014 Stefania Druga, Sakana.ai",
+    "view_count": 34035
+  },
+  "SHMCGrNJJGc": {
+    "comment_count": 9,
+    "duration": 6973,
+    "like_count": 146,
+    "title": "How to Know If Your AI Agent Is Any Good: Evals With Phoenix & Claude \u2014 Laurie Voss, Arize AI",
+    "view_count": 19244
+  },
+  "SKDJo2CopRs": {
+    "comment_count": 14,
+    "duration": 1490,
+    "like_count": 189,
+    "title": "Why Eval++ Is the Next Great Compute Primitive \u2014 Sunil Pai & Matt Carey, Cloudflare",
+    "view_count": 10141
+  },
+  "SS-A8sE7hkw": {
+    "comment_count": 5,
+    "duration": 1252,
+    "like_count": 37,
+    "title": "Sovereign Escape Velocity: Ownership w Open Models \u2014 Gus Martins, & Ian Ballantyne, Google DeepMind",
+    "view_count": 1784
+  },
+  "ShuJ_CN6zr4": {
+    "comment_count": 50,
+    "duration": 933,
+    "like_count": 1291,
+    "title": "Making Codebases Agent Ready \u2013 Eno Reyes, Factory AI",
+    "view_count": 63885
+  },
+  "T3SS931wU0I": {
+    "comment_count": 14,
+    "duration": 1094,
+    "like_count": 197,
+    "title": "Agentic Search vs Vector Search for Coding Agents: We Ran the Eval \u2014 Braintrust",
+    "view_count": 25296
+  },
+  "TKmfBnW0mQA": {
+    "comment_count": 4,
+    "duration": 1061,
+    "like_count": 144,
+    "title": "Fixing bugs in Gemma, Llama, & Phi 3: Daniel Han",
+    "view_count": 3357
+  },
+  "TN3mj92oZ8I": {
+    "comment_count": 11,
+    "duration": 772,
+    "like_count": 241,
+    "title": "Building Self-Improving Agent Software Factories \u2014 Suraj Gupta, Warp",
+    "view_count": 35361
+  },
+  "TRe1u7dHYiA": {
+    "comment_count": 1,
+    "duration": 1232,
+    "like_count": 28,
+    "title": "What Makes Open Models Fast in Production \u2014 Sujee Maniyam, Nebius",
+    "view_count": 7468
+  },
+  "TeErpYBUIeM": {
+    "comment_count": 4,
+    "duration": 1026,
+    "like_count": 63,
+    "title": "The Self-Improving OSS Agent Stack \u2014 Marc Klingen, Langfuse",
+    "view_count": 9604
+  },
+  "UG9IAdmi2Dg": {
+    "comment_count": 9,
+    "duration": 1183,
+    "like_count": 151,
+    "title": "Building the platform for agent coordination \u2014 Tom Moor, Linear",
+    "view_count": 10400
+  },
+  "UGjk3Uk0MxM": {
+    "comment_count": 2,
+    "duration": 3097,
+    "like_count": 61,
+    "title": "The Model Swap Workshop: GPT-5.5 vs Kimi vs DeepSeek vs Mistral \u2014 Pamela Fox, Microsoft",
+    "view_count": 11230
+  },
+  "UGuNt2_Oz8s": {
+    "comment_count": 6,
+    "duration": 3184,
+    "like_count": 68,
+    "title": "Agents That Self Improve While You Sleep - Fuad Ali, Arize AI",
+    "view_count": 13537
+  },
+  "Ubwb6NzegyA": {
+    "comment_count": 3,
+    "duration": 1202,
+    "like_count": 219,
+    "title": "Agentic Evaluations at Scale, For Everybody \u2014 Nicholas Kang & Michael Aaron, Google DeepMind",
+    "view_count": 23267
+  },
+  "V-EDrhIhHzQ": {
+    "comment_count": 11,
+    "duration": 2812,
+    "like_count": 319,
+    "title": "Modern Post-Training: A Deep Dive  \u2014 Will Brown, Prime Intellect",
+    "view_count": 17163
+  },
+  "X6l4lpA0_NY": {
+    "comment_count": 26,
+    "duration": 1231,
+    "like_count": 655,
+    "title": "Harness Engineering: How to Build a Software Factory \u2014 Dru Knox, Tessl",
+    "view_count": 83981
+  },
+  "XIHZpZtYCzo": {
+    "comment_count": 1,
+    "duration": 1033,
+    "like_count": 17,
+    "title": "Your AI Agents Shouldn't Care Where They Run - Nikhil Harithas, Factory",
+    "view_count": 6421
+  },
+  "XWcXwnysmpY": {
+    "comment_count": 1,
+    "duration": 1131,
+    "like_count": 64,
+    "title": "The Spatial Harness: Bringing Agents to the Canvas \u2014 Max Drake, tldraw",
+    "view_count": 8810
+  },
+  "Xfl50508LZM": {
+    "comment_count": 9,
+    "duration": 7458,
+    "like_count": 415,
+    "title": "Ship Real Agents: Hands-On Evals for Agentic Applications \u2014 Laurie Voss, Arize",
+    "view_count": 26977
+  },
+  "Xmkl27AM2VQ": {
+    "comment_count": 8,
+    "duration": 985,
+    "like_count": 61,
+    "title": "Unveiling the latest Gemma model advancements: Kathleen Kenealy",
+    "view_count": 2042
+  },
+  "XyV6bSMyq-I": {
+    "comment_count": 12,
+    "duration": 1026,
+    "like_count": 108,
+    "title": "How We Built an Agent That Improves Itself \u2014 Zubin Aysola, Weights & Biases",
+    "view_count": 25545
+  },
+  "YXowceUKYJI": {
+    "comment_count": null,
+    "duration": 1307,
+    "like_count": 32,
+    "title": "KV Cache-Aware Routing and P/D Disaggregation on Kubernetes \u2014 Yuchen Fama & Ashish Kamra, Red Hat",
+    "view_count": 5302
+  },
+  "YZHPEkfy2kc": {
+    "comment_count": 8,
+    "duration": 2632,
+    "like_count": 182,
+    "title": "$1 AI Guardrails: The Unreasonable Effectiveness of Finetuned ModernBERTs \u2013 Diego Carpintero",
+    "view_count": 8037
+  },
+  "YvQ4BVTWfHI": {
+    "comment_count": 3,
+    "duration": 1062,
+    "like_count": 20,
+    "title": "Is a Faster Model Actually Faster? Test the Whole Job \u2014 Morgan Suo, MiniMax",
+    "view_count": 4938
+  },
+  "_0SQh8a1Osk": {
+    "comment_count": 6,
+    "duration": 1055,
+    "like_count": 74,
+    "title": "Don't Vibe Code Your Agent Infrastructure - Akshat Bubna, Modal",
+    "view_count": 15512
+  },
+  "_A367W_qvc8": {
+    "comment_count": 61,
+    "duration": 1142,
+    "like_count": 1163,
+    "title": "Gemma 4 Deep Dive \u2014 Cassidy Hardin, Researcher, Google DeepMind",
+    "view_count": 46887
+  },
+  "_gVFUEdhCyI": {
+    "comment_count": 17,
+    "duration": 926,
+    "like_count": 641,
+    "title": "Gemma, DeepMind's Family of Open Models \u2014\u00a0Omar Sanseviero, Google DeepMind",
+    "view_count": 27068
+  },
+  "a2muGkT4WD4": {
+    "comment_count": 7,
+    "duration": 650,
+    "like_count": 348,
+    "title": "Running LLMs on your iPhone: 40 tok/s Gemma 4 with MLX \u2014\u00a0Adrien Grondin, Locally AI",
+    "view_count": 15548
+  },
+  "a4BV0gGmXgA": {
+    "comment_count": 3,
+    "duration": 1185,
+    "like_count": 423,
+    "title": "Five hard earned lessons about Evals \u2014\u00a0Ankur Goyal, Braintrust",
+    "view_count": 22831
+  },
+  "am_oeAoUhew": {
+    "comment_count": 182,
+    "duration": 2780,
+    "like_count": 4218,
+    "title": "Harness Engineering: How to Build Software When Humans Steer, Agents Execute \u2014\u00a0Ryan Lopopolo, OpenAI",
+    "view_count": 276963
+  },
+  "b0xlsQ_6wUQ": {
+    "comment_count": 9,
+    "duration": 1514,
+    "like_count": 208,
+    "title": "The Future of Qwen: A Generalist Agent Model \u2014\u00a0Junyang Lin, Alibaba Qwen",
+    "view_count": 8918
+  },
+  "bMjlRrWjdT0": {
+    "comment_count": 4,
+    "duration": 971,
+    "like_count": 55,
+    "title": "AI Evals for Cross-Functional Teams \u2014 Nachiket Paranjape & Swaroop Chitlur Haridas, DoorDash",
+    "view_count": 6467
+  },
+  "bk0TmxoZlUY": {
+    "comment_count": 15,
+    "duration": 2911,
+    "like_count": 492,
+    "title": "Evals 101 \u2014 Doug Guthrie, Braintrust",
+    "view_count": 37604
+  },
+  "c35YoMdnI78": {
+    "comment_count": 33,
+    "duration": 3616,
+    "like_count": 285,
+    "title": "The Great Loops Debate \u2014\u00a0Dex Horthy, Geoff Huntley, Ian Livingstone, Greg Pstrucha, @insecure-agents",
+    "view_count": 19788
+  },
+  "c3Zw3I_aowU": {
+    "comment_count": 39,
+    "duration": 879,
+    "like_count": 605,
+    "title": "Building a Safe Software Factory \u2014 Andrew Finch, Sonar",
+    "view_count": 65232
+  },
+  "cCRO3ChaYhM": {
+    "comment_count": 1,
+    "duration": 1274,
+    "like_count": 43,
+    "title": "Platforms for Humans and Machines: Engineering for the Age of Agents \u2014\u00a0Juan Herreros Elorza",
+    "view_count": 2616
+  },
+  "cXPYtkosXG4": {
+    "comment_count": 8,
+    "duration": 1509,
+    "like_count": 262,
+    "title": "Domain adaptation and fine-tuning for domain-specific LLMs: Abi Aryan",
+    "view_count": 10549
+  },
+  "dAoOYFx7ZYw": {
+    "comment_count": 14,
+    "duration": 878,
+    "like_count": 273,
+    "title": "Stop Giving Your Agent Tools. Give It a Sandbox - Mikyo King, Arize AI",
+    "view_count": 48978
+  },
+  "eAXxdtNlK04": {
+    "comment_count": 12,
+    "duration": 1059,
+    "like_count": 270,
+    "title": "Stop Burning Tokens: Why self-improvement needs domain expertise first - Annabell Sch\u00e4fer, Langfuse",
+    "view_count": 10559
+  },
+  "eLXF0VojuSs": {
+    "comment_count": 9,
+    "duration": 1124,
+    "like_count": 605,
+    "title": "How to Construct Domain Specific LLM Evaluation Systems: Hamel Husain and Emil Sedgh",
+    "view_count": 22858
+  },
+  "ePMvfa8vgL8": {
+    "comment_count": null,
+    "duration": 1134,
+    "like_count": 33,
+    "title": "Customized, production ready inference with open source models: Dmytro (Dima) Dzhulgakov",
+    "view_count": 1816
+  },
+  "eXA2tjRZIbY": {
+    "comment_count": 4,
+    "duration": 1265,
+    "like_count": 50,
+    "title": "The 6 Pillars of an Agentic Harness for Production \u2014 Varun Krovvidi, Resolve AI",
+    "view_count": 8734
+  },
+  "ewtOo0scUh0": {
+    "comment_count": 1,
+    "duration": 1151,
+    "like_count": 46,
+    "title": "Data and Environment Curation for Post-Training LLMs \u2014 Mahesh Sathiamoorthy, Bespoke Labs",
+    "view_count": 3213
+  },
+  "exiwa9QbQXI": {
+    "comment_count": 10,
+    "duration": 1112,
+    "like_count": 206,
+    "title": "The Software Factory: From Bug Report to Production Code \u2014 Davis Palmie, Factory",
+    "view_count": 23938
+  },
+  "fTHByDwTxGM": {
+    "comment_count": 30,
+    "duration": 1070,
+    "like_count": 475,
+    "title": "Post-Training Gemini 4 for Real Engineering Work \u2014 Melvin Johnson, Google DeepMind",
+    "view_count": 60974
+  },
+  "flf_IKnFYnE": {
+    "comment_count": 11,
+    "duration": 1332,
+    "like_count": 314,
+    "title": "From Stateless Nightmares to Durable Agents \u2014 Samuel Colvin, Pydantic",
+    "view_count": 16333
+  },
+  "fnuNVFgLjHA": {
+    "comment_count": 2,
+    "duration": 2335,
+    "like_count": 29,
+    "title": "Building Self-Learning Loops for Your Agent \u2014 Fuad Ali, Arize AI",
+    "view_count": 6350
+  },
+  "fz6-NS7qpZc": {
+    "comment_count": null,
+    "duration": 3573,
+    "like_count": 25,
+    "title": "How I Learned to Stop Worrying and Love the Sandbox \u2014 Matt Brockman, E2B",
+    "view_count": 5091
+  },
+  "gv4w23xYj-0": {
+    "comment_count": 16,
+    "duration": 2119,
+    "like_count": 346,
+    "title": "How to Write Your First AI Eval - SallyAnn DeLucia, Arize AI",
+    "view_count": 46793
+  },
+  "gxVZ_1tuuq4": {
+    "comment_count": 8,
+    "duration": 1246,
+    "like_count": 188,
+    "title": "Harness Engineering: Building the Production Cage for Powerful Domain Agents \u2014 Mike Chambers, AWS",
+    "view_count": 29736
+  },
+  "h403btjldDQ": {
+    "comment_count": 55,
+    "duration": 1474,
+    "like_count": 1237,
+    "title": "Paperclip: Open Source Human Control Plane for AI Labor \u2014\u00a0Dotta Bippa",
+    "view_count": 52556
+  },
+  "hUCn9ZnXujQ": {
+    "comment_count": 155,
+    "duration": 3679,
+    "like_count": 2298,
+    "title": "Build a Coding Agent Harness From an Empty Loop \u2014 Tejas Kumar, IBM",
+    "view_count": 161140
+  },
+  "htod7Nv1cBc": {
+    "comment_count": 2,
+    "duration": 903,
+    "like_count": 25,
+    "title": "How MiniMax M3 Was Built: Sparse Attention and Native Multimodality \u2014 Olive Song",
+    "view_count": 6114
+  },
+  "iH_wV8BbS24": {
+    "comment_count": 27,
+    "duration": 862,
+    "like_count": 458,
+    "title": "Sandboxes Aren't Optional: 4 Ways to Isolate Coding Agents \u2014 Robert Brennan, OpenHands",
+    "view_count": 112406
+  },
+  "iNkFlCiij0U": {
+    "comment_count": null,
+    "duration": 1405,
+    "like_count": 110,
+    "title": "The Art & Science of Benchmarking Agents \u2014 Vincent Chen, Snorkel AI",
+    "view_count": 8048
+  },
+  "iheWKg2Tkrk": {
+    "comment_count": 9,
+    "duration": 966,
+    "like_count": 152,
+    "title": "Ship Production Software in Minutes, Not Months \u2014 Eno Reyes, Factory",
+    "view_count": 6754
+  },
+  "jA_x7F8caHI": {
+    "comment_count": 9,
+    "duration": 1297,
+    "like_count": 39,
+    "title": "No Memory, No Harness: Why the Database Is the Last Line of Defense \u2014 Kay Malcolm, Oracle",
+    "view_count": 8607
+  },
+  "jtzh-GBXBWc": {
+    "comment_count": 6,
+    "duration": 598,
+    "like_count": 32,
+    "title": "The Factory That Dreams: 39 AI Agents, No Framework - Rushabh Doshi, Machinecraft",
+    "view_count": 1911
+  },
+  "k35LeKZEhiE": {
+    "comment_count": 2,
+    "duration": 1100,
+    "like_count": 139,
+    "title": "Learning on the Job: The Future of Post-Training \u2014 Raymond Feng, Applied Compute",
+    "view_count": 7840
+  },
+  "k72eLcYpVys": {
+    "comment_count": null,
+    "duration": 919,
+    "like_count": 14,
+    "title": "1,000 Agent Tasks in a Sandbox: What Breaks When LLMs Run Code \u2014 Kevin Orellana, AWS",
+    "view_count": 3233
+  },
+  "khVX_BUnEwU": {
+    "comment_count": 18,
+    "duration": 1054,
+    "like_count": 418,
+    "title": "Active Graph Agent Runtime (BabyAGI 4) \u2014 Yohei Nakajima, Untapped Capital",
+    "view_count": 16515
+  },
+  "kmV-qg4uoNI": {
+    "comment_count": 4,
+    "duration": 4188,
+    "like_count": 138,
+    "title": "Building durable Agents with Workflow DevKit & AI SDK - Peter Wielander, Vercel",
+    "view_count": 9433
+  },
+  "l1-D89bAuOA": {
+    "comment_count": null,
+    "duration": 967,
+    "like_count": 21,
+    "title": "Are LLM Performance Benchmarks Reliable? \u2014 Ashok Chandrasekar & Jason Kramberger, Google",
+    "view_count": 6678
+  },
+  "lY1iFbDPRlw": {
+    "comment_count": 16,
+    "duration": 820,
+    "like_count": 206,
+    "title": "Minimax M2: Building the #1 Open Model \u2013 Olive Song, MiniMax",
+    "view_count": 91518
+  },
+  "m6MF1OR_9kM": {
+    "comment_count": 4,
+    "duration": 1179,
+    "like_count": 115,
+    "title": "Z.ai GLM 4.6: What We Learned From 100 Million Open Source Downloads \u2014 Yuxuan Zhang, Z.ai",
+    "view_count": 6213
+  },
+  "mMw3arwQsL0": {
+    "comment_count": 10,
+    "duration": 1202,
+    "like_count": 33,
+    "title": "1,368 AI Failures and What They Teach About Evals \u2014 Vishal Srivastava, New York Life & Tanmay Sah",
+    "view_count": 7281
+  },
+  "mUQoVz7THu0": {
+    "comment_count": 1,
+    "duration": 1066,
+    "like_count": 58,
+    "title": "Why Building an Eval Platform Is Harder Than It Looks \u2014 Braintrust",
+    "view_count": 17906
+  },
+  "maRzp4kImJ4": {
+    "comment_count": 4,
+    "duration": 1190,
+    "like_count": 52,
+    "title": "Taking Reinforcement Learning Cross Datacenter \u2014 Nan Jiang, Modal",
+    "view_count": 2605
+  },
+  "n9rjuBuShko": {
+    "comment_count": 3,
+    "duration": 1073,
+    "like_count": 112,
+    "title": "Building LinkedIn's GenAI Platform \u2014\u00a0Xiaofeng Wang",
+    "view_count": 6393
+  },
+  "nKjPBAw_N_0": {
+    "comment_count": 74,
+    "duration": 1321,
+    "like_count": 1694,
+    "title": "How to Build a Software Factory That Improves Itself - Zach Lloyd, Warp",
+    "view_count": 245132
+  },
+  "nbZzSC5A6hs": {
+    "comment_count": 9,
+    "duration": 1129,
+    "like_count": 364,
+    "title": "Lessons from the Trenches: Building LLM Evals That Work IRL: Aparna Dhinkaran",
+    "view_count": 15760
+  },
+  "o15AaYl7Wu0": {
+    "comment_count": 2,
+    "duration": 1219,
+    "like_count": 313,
+    "title": "Efficient Reinforcement Learning \u2013 Rhythm Garg & Linden Li, Applied Compute",
+    "view_count": 14023
+  },
+  "oWTEiYpxl80": {
+    "comment_count": 4,
+    "duration": 1241,
+    "like_count": 45,
+    "title": "Why AI Agents Should Have Their Own Sandbox \u2014 Philipp Schmid, Google DeepMind",
+    "view_count": 9169
+  },
+  "obfPzbapMIM": {
+    "comment_count": 9,
+    "duration": 3212,
+    "like_count": 99,
+    "title": "Evals for High-Stakes AI Agents \u2014 Doneyli De Jesus & Annabell Sch\u00e4fer, Langfuse",
+    "view_count": 20908
+  },
+  "ow1we5PzK-o": {
+    "comment_count": 157,
+    "duration": 1110,
+    "like_count": 5396,
+    "title": "The Multi-Agent Architecture That Actually Ships \u2014 Luke Alvoeiro, Factory",
+    "view_count": 318481
+  },
+  "p1CmPZ2j6Lk": {
+    "comment_count": 12,
+    "duration": 1015,
+    "like_count": 542,
+    "title": "Agent Reinforcement Fine Tuning \u2013 Will Hang & Cathy Zhou, OpenAI",
+    "view_count": 25935
+  },
+  "pWXUkLP9uWM": {
+    "comment_count": 4,
+    "duration": 1223,
+    "like_count": 75,
+    "title": "First Steps Toward Automated AI Research \u2014 Richard Socher, CEO Recursive AI",
+    "view_count": 4685
+  },
+  "pmoDeA3RBZY": {
+    "comment_count": 36,
+    "duration": 1004,
+    "like_count": 238,
+    "title": "Dark Factory: OpenClaw Ships Faster Than You Can Read the Diff \u2014 Vincent Koc, OpenClaw",
+    "view_count": 13437
+  },
+  "prGP0huECPo": {
+    "comment_count": 5,
+    "duration": 1182,
+    "like_count": 76,
+    "title": "Without Caching, Your AI Agent Costs 10x More - George Cameron, Artificial Analysis",
+    "view_count": 12649
+  },
+  "q4Tr-DknG2M": {
+    "comment_count": 9,
+    "duration": 1232,
+    "like_count": 194,
+    "title": "Recursive Model Improvement \u2014 Lee Robinson, Cursor, SpaceXAI",
+    "view_count": 9442
+  },
+  "qdZzND79mcg": {
+    "comment_count": 23,
+    "duration": 2221,
+    "like_count": 224,
+    "title": "Beyond the Harness: A Journey Towards Adaptative Engineering - Rajiv Chandegra, Annicha Labs",
+    "view_count": 8927
+  },
+  "qflLT3SoVbw": {
+    "comment_count": 5,
+    "duration": 1211,
+    "like_count": 23,
+    "title": "Stop Fine-Tuning to Fix Retrieval Problems \u2014 Anant Srivastava",
+    "view_count": 7219
+  },
+  "rD23-VZZHOo": {
+    "comment_count": 6,
+    "duration": 969,
+    "like_count": 195,
+    "title": "Serving Voice AI at $1/hr: Open-source, LoRAs, Latency, Load Balancing - Neil Dwyer, Gabber",
+    "view_count": 7033
+  },
+  "rnDm57Py54A": {
+    "comment_count": 32,
+    "duration": 5016,
+    "like_count": 706,
+    "title": "Building your own software factory \u2014 Eric Zakariasson, Cursor",
+    "view_count": 52278
+  },
+  "sM1iYgz93HI": {
+    "comment_count": 2,
+    "duration": 1166,
+    "like_count": 37,
+    "title": "The Half Life of Agent Infrastructure \u2014 Ben Kus, Box",
+    "view_count": 6568
+  },
+  "svCnShDvgQg": {
+    "comment_count": 14,
+    "duration": 996,
+    "like_count": 168,
+    "title": "Two Roads to Durable Agents: Replay vs. Snapshot \u2014 Eric Allam, CEO, Trigger.dev",
+    "view_count": 8992
+  },
+  "tUPPVhBBcoM": {
+    "comment_count": 93,
+    "duration": 1236,
+    "like_count": 2519,
+    "title": "Software Engineering Is Becoming Factory Engineering \u2014 Zach Lloyd, Warp",
+    "view_count": 288794
+  },
+  "u-o0sW9nwmk": {
+    "comment_count": 6,
+    "duration": 1111,
+    "like_count": 117,
+    "title": "From 36% to 100%: How Self-Improving Agents Write Their Own Skills \u2014 Rafal Wilinski, Runlayer",
+    "view_count": 14582
+  },
+  "uIiA6DquRiE": {
+    "comment_count": 31,
+    "duration": 8420,
+    "like_count": 507,
+    "title": "Special Topics in Kernels, RL, Reward Hacking in Agents \u2014 Daniel Han, Unsloth",
+    "view_count": 17052
+  },
+  "uLrOI65XbDw": {
+    "comment_count": 20,
+    "duration": 1072,
+    "like_count": 1068,
+    "title": "Everything you need to know about Fine-tuning and Merging LLMs: Maxime Labonne",
+    "view_count": 35222
+  },
+  "vGCJ7diEtrw": {
+    "comment_count": 94,
+    "duration": 1369,
+    "like_count": 1294,
+    "title": "What It Actually Takes to Build a Software Factory \u2014 Tereza T\u00ed\u017ekov\u00e1, Factory",
+    "view_count": 171927
+  },
+  "vNssL4u5jb8": {
+    "comment_count": 1,
+    "duration": 903,
+    "like_count": 52,
+    "title": "Building State of the Art Open Weights Tool Use: The Command R Family: Sandra Kublik",
+    "view_count": 1914
+  },
+  "vi-2nasppAg": {
+    "comment_count": 21,
+    "duration": 3866,
+    "like_count": 220,
+    "title": "Make your own event-sourced agent harness using stream processors \u2014 Jonas Templestein, Iterate",
+    "view_count": 13557
+  },
+  "wJwTlvb_TSo": {
+    "comment_count": 18,
+    "duration": 1680,
+    "like_count": 36,
+    "title": "WTF do people use Open Models for??",
+    "view_count": 2464
+  },
+  "wpOA-UXynoM": {
+    "comment_count": 6,
+    "duration": 1281,
+    "like_count": 129,
+    "title": "How Forward Deployed Engineering is done at Factory \u2014 Eno Reyes",
+    "view_count": 7431
+  },
+  "wsFd22SL1s8": {
+    "comment_count": 20,
+    "duration": 2418,
+    "like_count": 446,
+    "title": "Arrakis: How To Build An AI Sandbox From Scratch - Abhishek Bhardwaj, OpenAI",
+    "view_count": 21493
+  },
+  "xIt_mTQp6mY": {
+    "comment_count": 22,
+    "duration": 1077,
+    "like_count": 692,
+    "title": "Loop Engineering from First Principles \u2014 Kyle Mistele, HumanLayer",
+    "view_count": 39310
+  },
+  "xs-ob87TTzg": {
+    "comment_count": 18,
+    "duration": 3647,
+    "like_count": 373,
+    "title": "Total Recall: Agent Memory and Harness Engineering \u2014 Ignacio Martinez, Oracle",
+    "view_count": 44091
+  },
+  "zHYQZFy0UVk": {
+    "comment_count": 1,
+    "duration": 385,
+    "like_count": 29,
+    "title": "Fine tune 20 Llama Models in 5 Minutes: Santosh Radha",
+    "view_count": 1383
+  },
+  "zKk7sDMGDEQ": {
+    "comment_count": 9,
+    "duration": 968,
+    "like_count": 129,
+    "title": "Benchmarking semantic code retrieval on Claude Code \u2014 Kuba Rogut, Turbopuffer",
+    "view_count": 7757
+  },
+  "zM9RYqCcioM": {
+    "comment_count": 29,
+    "duration": 1123,
+    "like_count": 489,
+    "title": "Finetuning: 500m AI agents in production with 2 engineers \u2014\u00a0Mustafa Ali & Kyle Corbitt",
+    "view_count": 23447
+  }
+}

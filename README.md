@@ -17,7 +17,7 @@ Research and reference materials for **AI Engineer World's Fair 2026**, held Jun
 
 ## Special Topics
 
-- [Special Topics Hub](digest/special-topics.md): overview page linking all seven curated sub-topics.
+- [Special Topics Hub](digest/special-topics.md): overview page linking all nine curated sub-topics.
 - [Software Factory & Dark Factory](digest/software-factory.md): curated index of Dark Factory and Software Factory talks, channel recordings, and keynote excerpts.
 - [Harness & Loop Engineering](digest/harness-loop-engineering.md): agent harness design, Ralph loops, feedback loops, and long-running execution.
 - [Eval (Evaluation & Benchmarking)](digest/eval.md): high-signal AI evals, closed-loop evaluation, agentic benchmarking, and eval platform talks.
@@ -25,6 +25,8 @@ Research and reference materials for **AI Engineer World's Fair 2026**, held Jun
 - [KV Cache & Prompt Caching](digest/kv-cache.md): KV cache-aware routing, P/D disaggregation, prompt caching economics, and on-device memory limits.
 - [Agent Platform & Infrastructure](digest/agent-platform.md): control planes, durable agent execution, workflow engines, and enterprise agent platforms.
 - [Sandbox & Agent Isolation](digest/sandbox.md): microVM isolation, network-as-sandbox, cloud sandbox fleets, and safe code execution.
+- [Open Models & Open Weights](digest/open-models.md): open-weight frontier models, enterprise adoption, and edge/CPU inference.
+- [Post-Training & RL](digest/post-training.md): reinforcement learning for agents, RFT/DPO/SFT, fine-tuning, and distillation.
 
 ## Data Sources
 

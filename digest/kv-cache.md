@@ -10,15 +10,23 @@ A curated index of talks and keynote excerpts covering **KV cache management**, 
 
 ---
 
+## Topic Summary
+
+| Topic Rank | Videos Listed | Total Views | Top Video Views | Total Likes | Total Comments | Avg Title Entropy |
+| ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| #9 of 9 | 3 | 23,224 | 12,649 | 134 | 7 | 3.97 |
+
+---
+
 ## 1. KV Cache & Caching Videos (AI Engineer Channel Snapshot)
 
-Sorted by captured YouTube view count [1] [2]:
+> **Ranking formula:** `Score` (0–100) combines four equally weighted (25% each), within-topic min-max normalized signals: **title Shannon entropy** (bits/char), `log1p(duration_seconds)`, `log1p(like_count)`, and `log1p(comment_count)`. Likes, comments, views, and durations were fetched live via `yt-dlp` and cached in `raw/youtube-special-topics-metrics.json`.
 
-| Video | Thumbnail | Views | Duration | Feed Rank | World's Fair 2026 Playlist |
-| --- | --- | ---: | ---: | ---: | --- |
-| [Without Caching, Your AI Agent Costs 10x More — George Cameron, Artificial Analysis](https://www.youtube.com/watch?v=prGP0huECPo) [1] | <a href="https://www.youtube.com/watch?v=prGP0huECPo" target="_blank" rel="noopener" aria-label="Watch on YouTube"><img class="youtube-thumbnail" src="https://i.ytimg.com/vi/prGP0huECPo/hqdefault.jpg" alt="YouTube thumbnail" loading="lazy"></a> | 12,000 | 19m 43s | 135 | — |
-| [KV Cache-Aware Routing and P/D Disaggregation on Kubernetes — Yuchen Fama & Ashish Kamra, Red Hat](https://www.youtube.com/watch?v=YXowceUKYJI) [1] [2] | <a href="https://www.youtube.com/watch?v=YXowceUKYJI" target="_blank" rel="noopener" aria-label="Watch on YouTube"><img class="youtube-thumbnail" src="https://i.ytimg.com/vi/YXowceUKYJI/hqdefault.jpg" alt="YouTube thumbnail" loading="lazy"></a> | 5,300 | 21m 48s | 508 | Yes |
-| [Your KV Cache Can Spot Attacks on Your AI Agents — Ari Azarafrooz, Intrinsec AI](https://www.youtube.com/watch?v=1NWnSwCB4NM) [1] | <a href="https://www.youtube.com/watch?v=1NWnSwCB4NM" target="_blank" rel="noopener" aria-label="Watch on YouTube"><img class="youtube-thumbnail" src="https://i.ytimg.com/vi/1NWnSwCB4NM/hqdefault.jpg" alt="YouTube thumbnail" loading="lazy"></a> | 5,200 | 7m 12s | 89 | — |
+| Rank | Score | Video | Thumbnail | Views | Likes | Comments | Duration | Entropy | Feed Rank |
+| ---: | ---: | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| 1 | 96.1 | [Without Caching, Your AI Agent Costs 10x More — George Cameron, Artificial Analysis](https://www.youtube.com/watch?v=prGP0huECPo) [1] | <a href="https://www.youtube.com/watch?v=prGP0huECPo" target="_blank" rel="noopener" aria-label="Watch on YouTube"><img class="youtube-thumbnail" src="https://i.ytimg.com/vi/prGP0huECPo/hqdefault.jpg" alt="YouTube thumbnail" loading="lazy"></a> | 12,649 | 76 | 5 | 19m 42s | 4.03 | 135 |
+| 2 | 54.8 | [KV Cache-Aware Routing and P/D Disaggregation on Kubernetes — Yuchen Fama & Ashish Kamra, Red Hat](https://www.youtube.com/watch?v=YXowceUKYJI) [1] [2] | <a href="https://www.youtube.com/watch?v=YXowceUKYJI" target="_blank" rel="noopener" aria-label="Watch on YouTube"><img class="youtube-thumbnail" src="https://i.ytimg.com/vi/YXowceUKYJI/hqdefault.jpg" alt="YouTube thumbnail" loading="lazy"></a> | 5,302 | 32 | — | 21m 47s | 4.05 | 508 |
+| 3 | 0.0 | [Your KV Cache Can Spot Attacks on Your AI Agents — Ari Azarafrooz, Intrinsec AI](https://www.youtube.com/watch?v=1NWnSwCB4NM) [1] | <a href="https://www.youtube.com/watch?v=1NWnSwCB4NM" target="_blank" rel="noopener" aria-label="Watch on YouTube"><img class="youtube-thumbnail" src="https://i.ytimg.com/vi/1NWnSwCB4NM/hqdefault.jpg" alt="YouTube thumbnail" loading="lazy"></a> | 5,273 | 26 | 2 | 7m 11s | 3.81 | 89 |
 
 ---
 
