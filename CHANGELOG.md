@@ -2,6 +2,14 @@
 
 This file records refreshes and content changes to the AI Engineer World's Fair 2026 schedule digest repository.
 
+## 2026-12-24
+
+- Refreshed the official AI Engineer channel feed from 1,512 to 1,573 entries. The watermark comparison found 62 new uploads in a complete newest-first prefix before `Cyt3LU8TyNc`; 1,511 of 1,512 previous IDs remain. The missing `dQmseZ6kz8w` — “Announcing the AI Engineer Network: Benjamin Dunphy” — was confirmed private and is not in the World's Fair playlist.
+- Refreshed the World's Fair 2026 playlist from 554 raw entries / 535 unique IDs to 563 raw entries / 544 unique IDs. Regenerated the playlist catalog with 539 channel-feed matches; five playlist IDs are absent from the current channel feed.
+- Regenerated the full channel catalog and categorized summary, World's Fair playlist catalog, latest-upload page, and 561-session catalog. The session catalog contains 346 YouTube links (197 playlist, 4 channel-feed, and 145 previously verified).
+- The latest-upload page now contains exactly the 539 current playlist/channel matches; it adds 10 records and removes the stale `0vphxNt4wyk` entry. The channel watermark was advanced after confirming the one missing prior video is private.
+- Validation passed: candidate IDs are unique, all 62 new uploads form a contiguous newest-first prefix, all 544 unique playlist IDs were reconciled (539 matched, five absent from feed), and the generated page ID set matches the playlist/channel intersection.
+
 ## 2026-11-15
 
 - Refreshed the official AI Engineer channel feed from 1,398 to 1,512 entries. The watermark comparison found 114 unseen videos in a complete newest-first prefix before `4UtrRVtUN_g`; all 1,398 prior IDs were present and none were missing.
