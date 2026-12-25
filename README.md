@@ -15,6 +15,10 @@ Research and reference materials for **AI Engineer World's Fair 2026**, held Jun
 - [World's Fair 2026 Latest Uploads](ai-engineer-youtube-new-uploads.html): the official World's Fair playlist videos sorted by newest-first channel upload order, with search, topic filtering, and sorting.
 - [Embedding Investigation Report](digest/embedding-investigation-report.md): analysis of vector preprocessing, duplicate detection, cosine similarity, and cluster verification.
 
+## Special Topics
+
+- [Software Factory & Dark Factory](digest/software-factory.md): curated index of Dark Factory and Software Factory talks, channel recordings, and keynote excerpts.
+
 ## Data Sources
 
 The published digests are based on the official conference schedule and speaker data, supplemented by the official AI Engineer YouTube channel and World's Fair playlist:

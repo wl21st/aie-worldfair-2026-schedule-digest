@@ -50,6 +50,14 @@ Operational documentation, repository scope, and context guidelines for AI codin
 
 ---
 
+## 🧩 Special Topics
+
+### 🏭 [Software Factory & Dark Factory](./digest/software-factory.html)
+
+Curated index of Dark Factory and Software Factory talks, YouTube channel recordings, and main-stage keynote takeaways (definitions, validation loops, counter-views, and hype vs. reality).
+
+---
+
 ## 📊 Dataset Summary
 
 | Document | Category | Total Records | Primary Focus |
