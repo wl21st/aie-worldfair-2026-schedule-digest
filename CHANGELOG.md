@@ -2,6 +2,12 @@
 
 This file records refreshes and content changes to the AI Engineer World's Fair 2026 schedule digest repository.
 
+## 2026-12-25
+
+- Cross-checked the 209 unlinked World's Fair 2026 sessions against the full 1,573-video `@aiDotEngineer` channel snapshot and World's Fair playlist.
+- Added 38 curated recording links to `scripts/generate_sessions_markdown.py` (3 channel-only records: `#462` → `FvxY8oPoI8o`, `#514`/`#544` → `snTZtttfL70`; and 35 retitled World's Fair playlist matches verified on title + speakers).
+- Regenerated `ai-engineer-worlds-fair-2026-sessions.md`: 390 of 561 sessions are now linked (197 playlist, 4 channel-feed, 145 previously verified, and 44 curated; 171 unmatched/ambiguous).
+
 ## 2026-12-24
 
 - Refreshed the official AI Engineer channel feed from 1,512 to 1,573 entries. The watermark comparison found 62 new uploads in a complete newest-first prefix before `Cyt3LU8TyNc`; 1,511 of 1,512 previous IDs remain. The missing `dQmseZ6kz8w` — “Announcing the AI Engineer Network: Benjamin Dunphy” — was confirmed private and is not in the World's Fair playlist.
