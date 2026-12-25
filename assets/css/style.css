@@ -1,13 +1,13 @@
 /* ==========================================================================
    AI Engineer World's Fair 2026 — Calm documentation UI
-   Fonts: Source Sans 3 (reading), JetBrains Mono (code & data)
+   Fonts: Overpass (reading), Overpass Mono (code & data)
    ========================================================================== */
 
 :root {
   color-scheme: dark;
 
-  --font-sans: 'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-sans: 'Overpass', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-mono: 'Overpass Mono', ui-monospace, SFMono-Regular, Menlo, monospace;
 
   --bg-page: #090d16;
   --bg-header: rgba(17, 24, 39, 0.88);
